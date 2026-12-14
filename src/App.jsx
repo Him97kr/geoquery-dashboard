@@ -6,6 +6,7 @@ import Explorer from "./pages/Explorer";
 import Rankings from "./pages/Rankings";
 import Outbreaks from "./pages/Outbreaks";
 import CountryDetail from "./pages/CountryDetail";
+import GeoPilotWidget from "./components/geopilot/GeoPilotWidget";
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
           </Routes>
         </div>
       </main>
+      <GeoPilotWidget />
     </div>
   );
 }
